@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Interactive Resume Builder</h1>
+    <div class="container">
+        <!-- Form Section -->
+        <div class="form-section">
+            <h2>Enter Your Details</h2>
+            <form id="resumeForm">
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <label>Phone:</label>
+                <input type="tel" id="phone" placeholder="Your Phone" required>
+
+                <label>Profile Summary:</label>
+                <textarea id="summary" placeholder="Write about yourself"></textarea>
+
+                <h3>Education</h3>
+                <div id="educationList"></div>
+                <button type="button" onclick="addEducation()">+ Add Education</button>
+
+                <h3>Skills</h3>
+                <input type="text" id="skills" placeholder="e.g., HTML, CSS, JS">
+
+                <h3>Experience</h3>
+                <div id="experienceList"></div>
+                <button type="button" onclick="addExperience()">+ Add Experience</button>
+
+                <div class="form-buttons">
+                    <button type="button" onclick="clearForm()">Clear Form</button>
+                    <button type="button" onclick="window.print()">Print Resume</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Resume Preview Section -->
+        <div class="resume-section">
+            <h2>Live Resume Preview</h2>
+            <div id="resumePreview">
+                <h1 id="previewName">Your Name</h1>
+                <p id="previewEmail">Email</p>
+                <p id="previewPhone">Phone</p>
+                <h3>Profile Summary</h3>
+                <p id="previewSummary">Summary will appear here...</p>
+                <h3>Education</h3>
+                <ul id="previewEducation"></ul>
+                <h3>Skills</h3>
+                <p id="previewSkills"></p>
+                <h3>Experience</h3>
+                <ul id="previewExperience"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
